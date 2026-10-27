@@ -1,0 +1,66 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Gradle & Build Artifacts
+.gradle/
+**/.gradle/
+**/android/.gradle/
+android/.gradle/
+.kotlin/
+**/.kotlin/
+captures/
+**/captures/
+android/captures/
+*.apk
+*.aab
+
+# Keystore & Local Properties
+**/local.properties
+android/local.properties
+**/key.properties
+android/key.properties
+**/*.keystore
+**/*.jks
+
+# IntelliJ & IDE related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter / Dart / Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+build/
+**/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio build outputs
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/app/build/
