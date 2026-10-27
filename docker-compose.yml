@@ -1,0 +1,28 @@
+services:
+  apk-builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BUILD_NAME: ${BUILD_NAME:-1.1.0}
+        BUILD_NUMBER: ${BUILD_NUMBER:-2}
+    image: dynamic-island/apk-builder:1.1.0
+    environment:
+      PUB_CACHE: /pub-cache
+      GRADLE_USER_HOME: /gradle-home
+    volumes:
+      # Build caches survive between builds so re-runs are fast.
+      - pub-cache:/pub-cache
+      - gradle-home:/gradle-home
+      # The release APK + checksums.txt land here on the host.
+      - ./dist:/output
+    # One-shot build job: it builds the APK, writes it to ./dist and exits.
+    # A healthcheck and an always-on restart policy would be meaningless for
+    # an exit-after-build container, and there is no URL to open because the
+    # deliverable is an Android APK.
+    restart: "no"
+    init: true
+
+volumes:
+  pub-cache:
+  gradle-home:

@@ -1,0 +1,36 @@
+# VCS
+.git
+.gitignore
+.gitattributes
+
+# Local state and caches
+.gradle
+.idea
+.vscode
+.kotlin
+.dart_tool
+.pub-cache
+build
+android/.gradle
+android/.kotlin
+android/app/build
+
+# Local-only machine config and secrets
+android/local.properties
+android/key.properties
+key.properties
+*.keystore
+*.jks
+.env
+.env.*
+
+# Build outputs and scratch dirs
+dist
+.tmp-fonts
+*.iml
+*.log
+*.apk
+*.aab
+
+# Docs are not needed to compile the APK
+*.md
